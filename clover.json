@@ -1,0 +1,10 @@
+{
+  "name": "CloverXiaoQ",
+  "type": "js",
+  "version": "0.1.0",
+  "author": "sisi0318",
+  "description": "将本机 QQ 内置 AI 助手「小Q」封装为本地 OpenAI 兼容接口服务，支持流式输出、思考过程与多轮会话",
+  "format": "esm",
+  "entry": "main.js",
+  "rendererEntry": "renderer.js"
+}

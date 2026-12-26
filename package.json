@@ -1,0 +1,26 @@
+{
+  "name": "clover-xiaoq",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "description": "将本机 QQ 内置 AI 助手「小Q」封装为本地 OpenAI 兼容 API 服务的 CloverNT 插件，支持流式输出、联网引用清洗与多轮会话",
+  "author": "sisi0318",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sisi0318/CloverXiaoQ.git"
+  },
+  "homepage": "https://github.com/sisi0318/CloverXiaoQ#readme",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@clovernt/sdk": "github:CloverNT/clovernt-sdk#dev",
+    "@types/node": "^22.20.7",
+    "electron": "^37.10.3",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3"
+  }
+}
